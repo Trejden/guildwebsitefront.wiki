@@ -7,4 +7,6 @@ It will not work without it's back-end site that may either be included into thi
 
 Project and by extension the website front-end is developped as a part of student's project.
 
+Example content based on [TPG] from game GW2
+
 Wiki W.I.P. :)
